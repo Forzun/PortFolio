@@ -26,7 +26,7 @@ export type Skills = {
 };
 
 export const projects: Projects[] = [
-  {
+{
     title: "Goo",
     slug: "goo",
     src: "/projects/landing-page/goo.webp",

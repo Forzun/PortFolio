@@ -21,6 +21,9 @@ const hankenGrotesk = Hanken_Grotesk({
 export const metadata: Metadata = {
   title: "Forzun",
   description: "Forzun Portfolio",
+  icons: {
+    icon: "/logo/forzun-icon.avif",
+  },
 };
 
 <Toaster />;
