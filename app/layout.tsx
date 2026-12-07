@@ -6,6 +6,7 @@ import { ViewTransitions } from "next-view-transitions";
 import Footer from "@/components/footer";
 import { Toaster } from "sonner";
 import { SoundProvider } from "@web-kits/audio/react";
+// import WalkingCharacters from "@/components/walking-characters";
 
 const instrumentSerif = Instrument_Serif({
   variable: "--font-instrument",
@@ -36,13 +37,14 @@ export default function RootLayout({
     <ViewTransitions>
       <html lang="en" suppressHydrationWarning>
         <body
-          className={`${hankenGrotesk.className} ${instrumentSerif.variable} antialiased [--pattern-fg:var(--color-neutral-950)]/5  selection:bg-neutral-400 selection:text-white`}
+          className={`relative ${hankenGrotesk.className} ${instrumentSerif.variable} antialiased [--pattern-fg:var(--color-neutral-950)]/5  selection:bg-neutral-400 selection:text-white`}
         >
           <SoundProvider>
             <Toaster position="top-center" />
             <Navbar />
             {children}
             <Footer />
+            {/* <WalkingCharacters /> */}
           </SoundProvider>
         </body>
       </html>

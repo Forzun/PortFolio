@@ -57,6 +57,14 @@ export const projects: Projects[] = [
     video: "/projects/videos/dotDraw.mp4",
   },
   {
+    title:"Iddo",
+    slug: "iddo", 
+    src: "/projects/landing-page/iddo.avif",
+    description: "Iddo is a personal notebook for the thoughts you’re still shaping. Draft ideas, lock unfinished entries, and publish only when they feel ready. It’s your own quiet space on the web — no feeds, no algorithm, no pressure — just your words, your pace, and a link to share when you choose",
+    href: "https://iddo-sable.vercel.app/",
+    repo: "Forzun/Iddo",
+  },
+  {
     title: "Context-mini",
     slug: "context-mini",
     src: "/projects/landing-page/context-mini.webp",
